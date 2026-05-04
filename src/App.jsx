@@ -254,11 +254,12 @@ function ResultScreen({ answers, userInfo, onReset }) {
             )
           ),
         };
+        const formData = new FormData();
+        formData.append('data', JSON.stringify(row));
         await fetch(APPS_SCRIPT_URL, {
           method: 'POST',
           mode: 'no-cors',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(row),
+          body: formData,
         });
         setSubmitStatus('done');
       } catch {
