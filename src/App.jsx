@@ -8,7 +8,7 @@ import { DATA, QUESTIONS, LIKERT_LABELS, computeScores, getTopBottom } from './d
 /* ── Google Apps Script 웹훅 URL ──────────────────────────
    배포 후 아래 URL을 실제 Apps Script 웹 앱 URL로 교체하세요.
    -------------------------------------------------------- */
-const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz0XgtZ6arIPB8KRhtw-BlZlzTA3lrKW42KzeZOrVZF0XecnhQeS_bU-cYFlYRHmM_d/exec';
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzxCqQaZg8Iq80wmQU9_r_IqZINf2xSNSPyOinM66l4N5XgyitJSyP_4pKRih10zvQ0/exec';
 
 /* ─────────────────── Shared UI ─────────────────── */
 const Card = ({ children, style = {} }) => (
